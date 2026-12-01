@@ -13,7 +13,7 @@ Find below a list of my completed and ongoing projects, both self directed and f
 - [Olympic-fencing](https://github.com/Zargon42/Olympic-fencing): linear regression applied to a women's Olympic fencing dataset, implemented in C#
 - [Process-Mining-Project](https://github.com/Zargon42/process-mining-project): Hands on project analysing a real business' procurement event dataset using process mining techniques
 
-# Completed with ongoing improvements
+## Completed with ongoing improvements
 - [Schermavita](https://github.com/Zargon42/Schermavita): Native android app for sports and lifestyle tracking with Health Connect integration.
 - [Oly-Fencing-Networks](https://github.com/Zargon42/Oly-Fencing-Networks): A network science approach to the analysis of Olympic fencing results.
 - [pose_search_app](https://github.com/Zargon42/pose_search_app): a computer vision app that uses a fastapi framework to identify the image in a database with the closest pose vector to the user uploaded image.
